@@ -1,4 +1,5 @@
-﻿"use client";
+import AddProductForm from "./AddProductForm";
+"use client";
 
 import { useEffect, useState } from "react";
 
